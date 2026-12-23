@@ -1,0 +1,34 @@
+body > div {
+  width: 100%;
+  height: 100dvh;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+}
+
+div[id] {
+  width: 100px;
+  height: 200px;
+  margin: auto;
+  border: 2px double gainsboro;
+  border-radius: 8px 8px 20px 20px;
+  background-color: aliceblue;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+
+div[id] > div {
+  width: 100%;
+  height: 80%;
+  border-radius: 0 0 20px 20px;
+}
+
+.tea {
+  background-color: coral;
+}
+
+.coffee {
+  background-color: #6f4e37;
+}
